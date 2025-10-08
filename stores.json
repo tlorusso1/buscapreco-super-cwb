@@ -1,0 +1,14 @@
+[
+  {
+    "name": "muffato",
+    "base": "https://www.supermuffato.com.br",
+    "ofertas_path": "/ofertas",
+    "fixed_cluster_ids": null
+  },
+  {
+    "name": "festval",
+    "base": "https://www.festval.com",
+    "ofertas_path": "/ofertas",
+    "fixed_cluster_ids": null
+  }
+]
