@@ -1,0 +1,269 @@
+{
+  "title": "Why Money Goes Further in Germany",
+  "format": {"width": 1080, "height": 1920, "fps": 60},
+  "scenes": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "duration": 300,
+      "props": {
+        "eyebrow": "The Purchasing Power Files",
+        "title": "Why Money Goes Further in Germany",
+        "subtitle": "A data story about salaries, prices and what your money is really worth"
+      }
+    },
+    {
+      "id": "map-intro",
+      "type": "map",
+      "duration": 420,
+      "transition": {"type": "fade", "duration": 30},
+      "props": {
+        "eyebrow": "The Journey",
+        "title": "From Brazil to Europe",
+        "region": "world",
+        "highlights": [
+          {"country": "BR", "dot": true, "label": "Brazil"},
+          {"country": "DE", "dot": true, "label": "Germany"}
+        ],
+        "connections": [{"from": "BR", "to": "DE"}]
+      },
+      "lowerThird": {
+        "title": "9,800 km",
+        "subtitle": "São Paulo → Berlin",
+        "at": 200
+      }
+    },
+    {
+      "id": "zoom-germany",
+      "type": "map",
+      "duration": 360,
+      "transition": {"type": "blur", "duration": 30},
+      "props": {
+        "eyebrow": "Destination",
+        "title": "Germany",
+        "region": "europe",
+        "highlights": [{"country": "DE", "dot": true}],
+        "focus": {"country": "DE", "zoom": 2.4, "delay": 40, "duration": 90}
+      }
+    },
+    {
+      "id": "salary-number",
+      "type": "pictogramStat",
+      "duration": 330,
+      "transition": {"type": "mask", "duration": 32, "direction": "up"},
+      "props": {
+        "pictogram": "wallet",
+        "label": "Average net salary",
+        "value": 2343,
+        "prefix": "€",
+        "sublabel": "per month, after tax"
+      }
+    },
+    {
+      "id": "equivalent-callout",
+      "type": "callout",
+      "duration": 260,
+      "transition": {"type": "slide", "duration": 30, "direction": "up"},
+      "props": {
+        "align": "left",
+        "text": "That salary buys what R$ 10,000 buys in Brazil — more than four times the average wage."
+      }
+    },
+    {
+      "id": "comparison",
+      "type": "countryComparison",
+      "duration": 460,
+      "transition": {"type": "fade", "duration": 30},
+      "props": {
+        "eyebrow": "Head to head",
+        "title": "Same work, different worlds",
+        "metric": "salary",
+        "countries": [
+          {
+            "name": "Germany",
+            "code": "DE",
+            "salary": 2343,
+            "currency": "€",
+            "cost": "Medium",
+            "equivalentBrazil": 10000,
+            "purchasingPower": 92,
+            "highlight": true
+          },
+          {
+            "name": "Portugal",
+            "code": "PT",
+            "salary": 1145,
+            "currency": "€",
+            "cost": "Medium",
+            "equivalentBrazil": 4900,
+            "purchasingPower": 61
+          },
+          {
+            "name": "Brazil",
+            "code": "BR",
+            "salary": 505,
+            "currency": "€",
+            "cost": "High",
+            "equivalentBrazil": 2350,
+            "purchasingPower": 38
+          }
+        ]
+      }
+    },
+    {
+      "id": "salary-ranking",
+      "type": "ranking",
+      "duration": 460,
+      "transition": {"type": "slide", "duration": 32, "direction": "up"},
+      "props": {
+        "eyebrow": "Top 5",
+        "title": "Net salaries across Europe",
+        "prefix": "€",
+        "top": 5,
+        "items": [
+          {"label": "Switzerland", "value": 4902, "country": "CH"},
+          {"label": "Netherlands", "value": 2842, "country": "NL"},
+          {"label": "Germany", "value": 2343, "country": "DE", "highlight": true},
+          {"label": "France", "value": 2321, "country": "FR"},
+          {"label": "Spain", "value": 1751, "country": "ES"}
+        ]
+      }
+    },
+    {
+      "id": "cost-breakdown",
+      "type": "chart",
+      "duration": 440,
+      "transition": {"type": "sweep", "duration": 34},
+      "props": {
+        "chartType": "pie",
+        "eyebrow": "Where it goes",
+        "title": "A monthly budget in Berlin",
+        "data": [
+          {"label": "Rent", "value": 850},
+          {"label": "Food", "value": 400},
+          {"label": "Transport", "value": 86},
+          {"label": "Leisure", "value": 300},
+          {"label": "Savings", "value": 707}
+        ]
+      }
+    },
+    {
+      "id": "essentials",
+      "type": "iconGrid",
+      "duration": 380,
+      "transition": {"type": "fade", "duration": 30},
+      "props": {
+        "eyebrow": "Everyday prices",
+        "title": "What things cost",
+        "columns": 2,
+        "items": [
+          {"icon": "house", "label": "1-bed apartment, Berlin", "value": "€850"},
+          {"icon": "cart", "label": "Weekly groceries", "value": "€65"},
+          {"icon": "restaurant", "label": "Dinner for two", "value": "€60"},
+          {"icon": "car", "label": "Monthly transit pass", "value": "€49"}
+        ]
+      }
+    },
+    {
+      "id": "power-trend",
+      "type": "chart",
+      "duration": 460,
+      "transition": {"type": "slide", "duration": 32, "direction": "left"},
+      "props": {
+        "chartType": "line",
+        "eyebrow": "The gap widens",
+        "title": "Purchasing power index",
+        "series": [
+          {
+            "name": "Germany",
+            "points": [
+              {"label": "2019", "value": 84},
+              {"label": "2020", "value": 85},
+              {"label": "2021", "value": 87},
+              {"label": "2022", "value": 86},
+              {"label": "2023", "value": 89},
+              {"label": "2024", "value": 92}
+            ]
+          },
+          {
+            "name": "Brazil",
+            "color": "#8B93A7",
+            "points": [
+              {"label": "2019", "value": 46},
+              {"label": "2020", "value": 42},
+              {"label": "2021", "value": 39},
+              {"label": "2022", "value": 38},
+              {"label": "2023", "value": 38},
+              {"label": "2024", "value": 38}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bar-equivalents",
+      "type": "chart",
+      "duration": 440,
+      "transition": {"type": "fade", "duration": 30},
+      "props": {
+        "chartType": "horizontalBar",
+        "eyebrow": "Converted",
+        "title": "What each salary is worth in Brazil",
+        "prefix": "R$ ",
+        "data": [
+          {"label": "Germany", "value": 10000, "country": "DE", "highlight": true},
+          {"label": "Portugal", "value": 4900, "country": "PT"},
+          {"label": "Spain", "value": 7300, "country": "ES"},
+          {"label": "Brazil", "value": 2350, "country": "BR"}
+        ]
+      }
+    },
+    {
+      "id": "summary-table",
+      "type": "table",
+      "duration": 430,
+      "transition": {"type": "mask", "duration": 32, "direction": "left"},
+      "props": {
+        "eyebrow": "The ledger",
+        "title": "Side by side",
+        "columns": ["Country", "Salary", "Power"],
+        "accentColumn": 2,
+        "countries": ["DE", "PT", "ES", "BR"],
+        "rows": [
+          ["Germany", "€2,343", 92],
+          ["Portugal", "€1,145", 61],
+          ["Spain", "€1,751", 74],
+          ["Brazil", "€505", 38]
+        ]
+      }
+    },
+    {
+      "id": "dashboard",
+      "type": "dashboard",
+      "duration": 420,
+      "transition": {"type": "zoom", "duration": 30},
+      "props": {
+        "eyebrow": "The bottom line",
+        "title": "Germany, in numbers",
+        "columns": 2,
+        "stats": [
+          {"label": "Net salary", "value": 2343, "prefix": "€", "icon": "banknote", "trend": "up"},
+          {"label": "Purchasing power", "value": 92, "suffix": "/100", "icon": "wallet", "trend": "up"},
+          {"label": "Savings rate", "value": 30, "suffix": "%", "icon": "chart", "trend": "up"},
+          {"label": "vs. Brazil", "value": 4.3, "suffix": "×", "decimals": 1, "icon": "trend-up"}
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "duration": 320,
+      "transition": {"type": "blur", "duration": 34},
+      "props": {
+        "title": "It is not what you earn. It is what it buys.",
+        "subtitle": "Sources: Numbeo, Destatis, OECD — 2024 averages",
+        "credit": "The Purchasing Power Files"
+      }
+    }
+  ]
+}

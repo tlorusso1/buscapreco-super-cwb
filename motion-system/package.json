@@ -1,0 +1,30 @@
+{
+  "name": "motion-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium editorial motion graphics design system built on React + Remotion. Bloomberg / Apple Keynote / FT quality broadcast package, fully data-driven from JSON.",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Documentary out/documentary.mp4",
+    "render:landscape": "remotion render DocumentaryLandscape out/documentary-landscape.mp4",
+    "still": "remotion still Documentary out/frame.png",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.240",
+    "@remotion/fonts": "^4.0.240",
+    "d3-geo": "^3.1.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.240",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.0",
+    "@types/react": "^18.3.3",
+    "@types/topojson-client": "^3.1.5",
+    "typescript": "^5.5.4"
+  }
+}
